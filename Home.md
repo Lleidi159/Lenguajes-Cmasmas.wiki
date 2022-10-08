@@ -1,2 +1,2 @@
 Welcome to the Lenguajes-Cmasmas wiki!
-En esta pagina estoy haciendo mis inicios en la programación de c++ esta pagina la escribo para la posteridad donde se pueda ver que en mi principio no le sabia nada jajaja, tu diego del futuro recuerda a tu yo de 19 que vivía en cuu y estaba apenas viendo que pedo con su vida, nunca olvides todo lo que hemos vivido aqui.
+En esta pagina estoy haciendo mis inicios en la programación de c++ esta pagina la escribo para la posteridad donde se pueda ver que en mi principio no le sabia nada jajaja, tu diego del futuro recuerda a tu yo de 19 que vivía en cuu y estaba apenas viendo que pedo con su vida y la programación, nunca olvides todo lo que hemos vivido aquí un saludo. Sabado 05 de oct del 2022 desde Cuauhtémoc,chih.
